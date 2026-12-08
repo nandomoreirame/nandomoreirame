@@ -1,17 +1,17 @@
 <div align="center">
 
 <a href="https://nandomoreira.dev">
-  <img src="./assets/profile-header.svg?v=2026-12-06-12725" alt="Fernando Moreira. ENGENHEIRO DE IA  ·  FULL CYCLE  ·  PRODUCT BUILDER. do dado à produção, em São Paulo. Contato: github@nandomoreira.dev. Últimos repositórios: terminalnoir (5 dez), dotfiles (1 dez), playground (27 nov), noctalia-ghbar (27 nov), noctalia-scaffold (27 nov)" width="100%" />
+  <img src="./assets/profile-header.svg?v=2026-12-08-12481" alt="Fernando Moreira. ENGENHEIRO DE IA  ·  FULL CYCLE  ·  PRODUCT BUILDER. do dado à produção, em São Paulo. Contato: github@nandomoreira.dev. Últimos repositórios: dotfiles (7 dez), terminalnoir (5 dez), playground (27 nov), noctalia-ghbar (27 nov), noctalia-scaffold (27 nov)" width="100%" />
 </a>
 
 <br/>
 
 <a href="https://github.com/nandomoreirame">
-  <img src="./assets/contributions.svg?v=2026-12-06-12725" alt="12.725 contribuições nos últimos 12 meses, 260 dias ativos, pico de 287 em 5 dez." width="100%" />
+  <img src="./assets/contributions.svg?v=2026-12-08-12481" alt="12.481 contribuições nos últimos 12 meses, 262 dias ativos, pico de 311 em 5 dez." width="100%" />
 </a>
 
 <br/>
 
-<img src="./assets/tech-ecosystem.svg?v=2026-12-06-12725" alt="ECOSSISTEMA. as tecnologias com que eu construo software. IA E AGENTES: Claude Code, Codex, MCP, Gemini CLI, Grok, Cursor. FRONTEND: TypeScript, React, Next.js, Vue.js, Nuxt, Angular, Astro, Tailwind CSS. BACKEND E DADOS: Python, FastAPI, Polars, Node.js, Bun, Hono, PostgreSQL, BigQuery. CLOUD E SISTEMAS: AWS, Google Cloud, Docker, GitHub Actions, Rust, Go, Linux." width="100%" />
+<img src="./assets/tech-ecosystem.svg?v=2026-12-08-12481" alt="ECOSSISTEMA. as tecnologias com que eu construo software. IA E AGENTES: Claude Code, Codex, MCP, Gemini CLI, Grok, Cursor. FRONTEND: TypeScript, React, Next.js, Vue.js, Nuxt, Angular, Astro, Tailwind CSS. BACKEND E DADOS: Python, FastAPI, Polars, Node.js, Bun, Hono, PostgreSQL, BigQuery. CLOUD E SISTEMAS: AWS, Google Cloud, Docker, GitHub Actions, Rust, Go, Linux." width="100%" />
 
 </div>
